@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>CodePen - Birthday Gift</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div id="containe">
+      <div id="animate"></div>
+    </div>
+    <div class="moon">
+      <div class="crater1"></div>
+      <div class="crater2"></div>
+      <div class="crater3"></div>
+    </div>
+    <canvas id="canvas"></canvas>
+    <!-- <div id="sea"></div>
+    <div id="beach"></div>
+    <img
+      src="https://dl.dropbox.com/s/2k0mtrxc2dqurmh/jumping.png"
+      alt="jumping-people"
+      id="people"
+    /> -->
+    <!--<img src="https://dl.dropbox.com/s/zoftkmdxyyqr8ce/belair.png" alt="jumping-people" id="car" />-->
+
+    <div id="merrywrap" class="merrywrap">
+      <b style="font-size: larger; left: 50vh; position: relative; top: 90px">
+        HI FABI WELCOME TO A BADLY EDITED WEBSITE!!! WITH A VERY UGLY FONT SYTLE
+      </b>
+
+      <div class="giftbox">
+        <div class="cover">
+          <div></div>
+        </div>
+        <div class="box"></div>
+      </div>
+      <div class="icons">
+        <div class="row">
+          <span>H</span>
+          <span>a</span>
+          <span>p</span>
+          <span>p</span>
+          <span>y</span>
+        </div>
+        <div class="row">
+          <span>B</span>
+          <span>i</span>
+          <span>r</span>
+          <span>t</span>
+          <span>h</span>
+          <span>d</span>
+          <span>a</span>
+          <span>y</span>
+        </div>
+        <div class="row">
+          <span>F</span>
+          <span>a</span>
+          <span>b</span>
+          <span>i</span>
+          <!-- <span>t</span>
+      <span>h</span>
+      <span>e</span>
+      <span>a</span>
+      <span>r</span>
+      <span>t</span> -->
+        </div>
+      </div>
+    </div>
+
+    <div id="video">
+      <!--<iframe width="255" height="155" src="https://www.youtube.com/embed/KDxJlW6cxRk?controls=0&loop=1" frameborder="0" allowfullscreen></iframe>-->
+    </div>
+    <!-- partial -->
+    <script>
+      const boxClick = document.querySelector(".giftbox");
+      boxClick.addEventListener("click", () => {
+        console.log("clicked box");
+        var audio = document.getElementById("audio");
+        audio.play();
+      });
+    </script>
+    <audio id="audio" src="./title.mp3"></audio>
+    <script src="./script.js"></script>
+    <script src="./animate.js"></script>
+  </body>
+</html>
